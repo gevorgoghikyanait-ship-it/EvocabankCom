@@ -1,16 +1,17 @@
-// import App from "./App";
 import Header from './components/Header.jsx'
 import Hero from './components/HeroBanner.jsx'
-import Biomatric from './components/BiometricBanner.jsx'
+import Biometric from './components/BiometricBanner.jsx'
 import Best from './components/Best.jsx'
+import Cards from './components/CardsSlider.jsx'
 
 export default function App() {
-   return (
-   <div >
-    <Header/>
-    <Hero/>
-    <Biomatric/>
-    <Best/>
-   </div>
+  return (
+    <div>
+      <Header />
+      <Hero />
+      <Biometric />
+      <Best />
+      <Cards />
+    </div>
   )
 }
