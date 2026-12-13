@@ -6,6 +6,7 @@ import Cards from './components/CardsSlider.jsx'
 import Calculator from './components/Calculator.jsx'
 import Mobile from './components/MobileBanking.jsx'
 import Online from './components/Online.jsx'
+import Lastnews from './components/Lastnews.jsx'
 
 export default function App() {
   return (
@@ -18,6 +19,7 @@ export default function App() {
       <Calculator />
       <Mobile />
        <Online />
+       <Lastnews />
     </div>
   )
 }
