@@ -4,6 +4,7 @@ import Biometric from './components/BiometricBanner.jsx'
 import Best from './components/Best.jsx'
 import Cards from './components/CardsSlider.jsx'
 import Calculator from './components/Calculator.jsx'
+import Mobile from './components/MobileBanking.jsx'
 
 export default function App() {
   return (
@@ -14,6 +15,7 @@ export default function App() {
       <Best />
       <Cards />
       <Calculator />
+      <Mobile />
     </div>
   )
 }
