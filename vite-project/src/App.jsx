@@ -3,15 +3,17 @@ import Hero from './components/HeroBanner.jsx'
 import Biometric from './components/BiometricBanner.jsx'
 import Best from './components/Best.jsx'
 import Cards from './components/CardsSlider.jsx'
+import Calculator from './components/Calculator.jsx'
 
 export default function App() {
   return (
     <div>
       <Header />
-      <Hero />
+      <Hero />  
       <Biometric />
       <Best />
       <Cards />
+      <Calculator />
     </div>
   )
 }
