@@ -1,9 +1,9 @@
-export default function HeroSection() {
+export default function HeroBanner() {
     return (
         <section className="relative bg-black text-white rounded-bl-[100px] overflow-hidden pt-16 pb-8 px-8 md:px-16">
             {/* Հիմնական 2 սյունակ՝ ձախում տեքստ, աջում 3D նկար */}
             <div className="max-w-7xl mx-auto flex flex-col md:flex-row items-center justify-between gap-10">
-                
+
                 {/* Ձախ հատված */}
                 <div className="max-w-xl space-y-6 z-10">
                     <h1 className="text-3xl md:text-5xl font-bold leading-tight">
@@ -25,7 +25,7 @@ export default function HeroSection() {
                 <div className="relative flex justify-center md:justify-end">
                     {/* Հետևի մանուշակագույն լուսավորության էֆեկտ */}
                     <div className="absolute w-72 h-72 bg-purple-600/30 rounded-full blur-3xl"></div>
-                    
+
                     <img
                         src="/8444.png"
                         alt="Կարճ հեռախոսահամար 8444"
