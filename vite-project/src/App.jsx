@@ -8,6 +8,8 @@ import Mobile from './components/MobileBanking.jsx'
 import Online from './components/Online.jsx'
 import Lastnews from './components/Lastnews.jsx'
 import Location from './components/ExchangeAndLocations.jsx'
+import Review from './components/ReviewsSlider.jsx'
+import Footer from './components/Footer.jsx'
 
 export default function App() {
   return (
@@ -22,6 +24,8 @@ export default function App() {
        <Online />
        <Lastnews />
         <Location />
+          <Review />
+         <Footer />
     </div>
   )
 }

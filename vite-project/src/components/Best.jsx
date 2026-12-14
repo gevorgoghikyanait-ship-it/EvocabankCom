@@ -5,15 +5,13 @@ export default function BestOfEvoca() {
                 
                 <div className="relative z-10 flex flex-col lg:flex-row items-center lg:items-start justify-between gap-10">
                     
-                    <div className="w-full lg:w-[35%]"></div>
-
-                    <div className="w-full lg:w-[35%] flex justify-start items-center lg:self-center">
-    <img 
-        src="https://www.evoca.am/images-cache/histories/1/16448252170155/450x330.png" 
-        alt="Evocabank" 
-        className="w-64 md:w-80 lg:w-full max-w-[340px] h-auto object-contain"
-    />
-</div>
+                    <div className="w-full lg:w-[35%] flex justify-center items-center lg:self-center">
+                        <img 
+                            src="https://www.evoca.am/images-cache/histories/1/16448252170155/450x330.png" 
+                            alt="Evocabank" 
+                            className="w-64 md:w-80 lg:w-full max-w-[340px] h-auto object-contain"
+                        />
+                    </div>
 
                     <div className="w-full lg:w-[65%] space-y-8">
                         <h2 className="text-2xl md:text-4xl font-bold tracking-tight">
@@ -41,7 +39,6 @@ export default function BestOfEvoca() {
                         </div>
                     </div>
                 </div>
-                <div className="absolute bottom-0 right-0 w-44 h-24 bg-white rounded-tl-[60px] pointer-events-none hidden lg:block"></div>
             </div>
 
             
