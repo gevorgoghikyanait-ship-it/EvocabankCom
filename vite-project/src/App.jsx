@@ -7,6 +7,7 @@ import Calculator from './components/Calculator.jsx'
 import Mobile from './components/MobileBanking.jsx'
 import Online from './components/Online.jsx'
 import Lastnews from './components/Lastnews.jsx'
+import Location from './components/ExchangeAndLocations.jsx'
 
 export default function App() {
   return (
@@ -20,6 +21,7 @@ export default function App() {
       <Mobile />
        <Online />
        <Lastnews />
+        <Location />
     </div>
   )
 }
