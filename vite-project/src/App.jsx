@@ -33,7 +33,6 @@ export default function App() {
               <Lastnews />
               <Location />
               <Review />
-               <Review />
                <InstantPayments/>
             </div>
           }
