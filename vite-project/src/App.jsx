@@ -1,3 +1,4 @@
+import { BrowserRouter, Routes, Route } from 'react-router-dom'
 import Header from './components/Header.jsx'
 import Hero from './components/HeroBanner.jsx'
 import Biometric from './components/BiometricBanner.jsx'
@@ -10,22 +11,38 @@ import Lastnews from './components/Lastnews.jsx'
 import Location from './components/ExchangeAndLocations.jsx'
 import Review from './components/ReviewsSlider.jsx'
 import Footer from './components/Footer.jsx'
+import InstantPayments from './components/pages/InstantPayments.jsx'
 
 export default function App() {
   return (
-    <div>
+    <BrowserRouter>
       <Header />
-      <Hero />  
-      <Biometric />
-      <Best />
-      <Cards />
-      <Calculator />
-      <Mobile />
-       <Online />
-       <Lastnews />
-        <Location />
-          <Review />
-         <Footer />
-    </div>
+
+      <Routes>
+        <Route
+          path="/"
+          element={
+            <div>
+              <Hero />
+              <Biometric />
+              <Best />
+              <Cards />
+              <Calculator />
+              <Mobile />
+              <Online />
+              <Lastnews />
+              <Location />
+              <Review />
+               <Review />
+               <InstantPayments/>
+            </div>
+          }
+        />
+
+        <Route path="/instant-payments" element={<InstantPayments />} />
+      </Routes>
+
+      <Footer />
+    </BrowserRouter>
   )
 }

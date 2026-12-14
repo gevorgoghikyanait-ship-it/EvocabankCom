@@ -1,12 +1,16 @@
+import { Link } from "react-router-dom";
+
 export default function Header() {
     return (
         <header className="px-6 py-3">
             {/* 1-ին տող */}
             <div className="flex justify-between items-center gap-8 whitespace-nowrap text-sm">
                 <div className="flex gap-6">
-                    <p className="text-purple-600 font-semibold cursor-pointer">Անհատ</p>
+                    <Link to="/" className="text-purple-600 font-semibold cursor-pointer">Անհատ</Link>
                     <p className="cursor-pointer">Բիզնես</p>
-                    <p className="cursor-pointer">Ակնթարթային վճարումներ</p>
+                    <Link to="/instant-payments" className="cursor-pointer hover:text-purple-600 transition">
+                        Ակնթարթային վճարումներ
+                    </Link>
                     <p className="cursor-pointer">Մեր մասին</p>
                     <p className="cursor-pointer">Նորություններ</p>
                     <p className="cursor-pointer">Բլոգ</p>
@@ -62,11 +66,13 @@ export default function Header() {
        
             <div className="flex justify-between items-center mt-8">
                 <div className="flex items-center gap-8">
-                    <img
-                        className="w-10 h-auto cursor-pointer shrink-0"
-                        src="https://play-lh.googleusercontent.com/X-B1V8E9BAqoWsTVodP7YL4vn0WQrCqobObR_vzedTvGlGQ6wj8cKhFRFxX32Ik9MkxmkI-Xed51fp4RBzRTzg=w240-h480-rw"
-                        alt="Evocabank logo"
-                    />
+                    <Link to="/">
+                        <img
+                            className="w-10 h-auto cursor-pointer shrink-0"
+                            src="https://play-lh.googleusercontent.com/X-B1V8E9BAqoWsTVodP7YL4vn0WQrCqobObR_vzedTvGlGQ6wj8cKhFRFxX32Ik9MkxmkI-Xed51fp4RBzRTzg=w240-h480-rw"
+                            alt="Evocabank logo"
+                        />
+                    </Link>
 
                     <div className="flex items-center gap-6 whitespace-nowrap text-sm">
                         <p className="font-semibold cursor-pointer">Վարկեր</p>
