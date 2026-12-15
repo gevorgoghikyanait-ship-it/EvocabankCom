@@ -3,7 +3,6 @@ import { Link } from "react-router-dom";
 export default function Header() {
     return (
         <header className="px-6 py-3">
-            {/* 1-ին տող */}
             <div className="flex justify-between items-center gap-8 whitespace-nowrap text-sm">
                 <div className="flex gap-6">
                     <Link to="/" className="text-purple-600 font-semibold cursor-pointer">Անհատ</Link>
