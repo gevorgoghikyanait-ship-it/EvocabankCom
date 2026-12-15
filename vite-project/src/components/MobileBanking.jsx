@@ -8,11 +8,13 @@ export default function MobileBanking() {
           
         </div>
         <div className="flex flex-col md:flex-row items-start gap-10">
-  <img
+
+          <a href="https://youtu.be/KwAgMHEx8ys">  <img
     src="https://www.evoca.am/images-cache/banners/1/16170067683633/485x304.jpg"
     alt="Օնլայն և մոբայլ բանկինգ"
     className="w-full max-w-md rounded-xl object-contain"
-  />
+  /></a>
+
 
   <div className="flex flex-col mt-4">
     <h1 className="text-3xl md:text-5xl font-bold text-white mb-4">

@@ -7,24 +7,19 @@ export default function BestOfEvoca() {
           alt="5 աստղ"
           className="w-36 sm:w-44 h-auto mix-blend-multiply mb-4"
         />
-
+        <a href="">
         <p className="text-sm sm:text-base text-[#2b2b2b] leading-relaxed">
-          Գերազանց սպասարկում, ընտիր ու հավես անձնակազմ <br />
-          Ազատության մասնաճյուղում։ Վարկային <br />
-          բաժնից շատ շնորհակալ եմ, վարկս… <br />
-          <br />
-          <span className="font-medium">Նունե Գևորգյան</span>
+         Գերազանց սպասարկում, ընտիր ու հավես անձնակազմ Ազատության մասնաճյուղում: Վարկային բաժնից շատ շնորհակալ եմ, վարկս ձևակերպվեց առանց ավելորդ քաշքշուկների` հեշտ, արագ, որակով: Սպասարկման…
+          <span className="font-medium"> <br />Նունե Գևորգյան</span>
         </p>
+        </a>
 
         <div className="relative w-full h-24 mt-2">
-          {/* Ձախ ձեռք */}
           <img
             src="https://www.evoca.am/img/reviews/hand1.png"
             alt="Ձախ ձեռք"
             className="w-20 sm:w-24 h-auto absolute left-4 sm:left-10 -top-2 animate-[bounce_3.5s_ease-in-out_infinite]"
           />
-
-          {/* Աջ ձեռք */}
           <img
             src="https://www.evoca.am/img/reviews/hand2.png"
             alt="Աջ ձեռք"

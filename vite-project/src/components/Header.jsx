@@ -10,7 +10,9 @@ export default function Header() {
                     <Link to="/instant-payments" className="cursor-pointer hover:text-purple-600 transition">
                         Ակնթարթային վճարումներ
                     </Link>
-                    <p className="cursor-pointer">Մեր մասին</p>
+                  <Link to="/about" className="cursor-pointer hover:text-purple-600 transition">
+    Մեր մասին
+</Link>
                     <p className="cursor-pointer">Նորություններ</p>
                     <p className="cursor-pointer">Բլոգ</p>
                     <p className="cursor-pointer">Կարիերա</p>
@@ -23,7 +25,6 @@ export default function Header() {
                     </div>
 
                     <div className="flex items-center gap-5 text-black">
-                        {/* 1. Location Pin */}
                         <button className="cursor-pointer hover:opacity-70 transition">
                             <svg className="w-5 h-5" viewBox="0 0 24 24" fill="currentColor">
                                 <path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5a2.5 2.5 0 010-5 2.5 2.5 0 010 5z" />

@@ -34,12 +34,10 @@ export default function BiometricBanner() {
         </p>
 
         <p className="text-[#4a4a4a] text-base leading-relaxed mb-9">
-          <span className="text-[#5e00d6] font-medium">Evoca</span>-ն միավորում է{' '}
+         Evoca-ն միավորում է{' '}
           <strong className="font-semibold text-[#2b2b2b]">Arca</strong> ազգային և{' '}
           UnionPay միջազգային վճարային համակարգերի հնարավորությունները մեկ քարտում՝ թողարկելով{' '}
-          <a href="#" className="text-[#5e00d6] font-medium hover:underline">
             Arca-UnionPay քարտը
-          </a>:
         </p>
 
         <button className="bg-[#5e00d6] hover:bg-[#4c00ad] transition-colors text-white font-semibold text-base px-12 py-3.5 rounded-full cursor-pointer">

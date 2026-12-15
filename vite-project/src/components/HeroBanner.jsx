@@ -1,10 +1,8 @@
 export default function HeroBanner() {
     return (
         <section className="relative bg-black text-white rounded-bl-[100px] overflow-hidden pt-16 pb-8 px-8 md:px-16">
-            {/* Հիմնական 2 սյունակ՝ ձախում տեքստ, աջում 3D նկար */}
             <div className="max-w-7xl mx-auto flex flex-col md:flex-row items-center justify-between gap-10">
 
-                {/* Ձախ հատված */}
                 <div className="max-w-xl space-y-6 z-10">
                     <h1 className="text-3xl md:text-5xl font-bold leading-tight">
                         Կարճ հեռախոսահամար՝ 8444
